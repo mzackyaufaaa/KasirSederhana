@@ -36,7 +36,6 @@ Project ini dibuat untuk mempelajari dan mempraktikkan dasar-dasar pemrograman J
 - Input menggunakan `Scanner`.
 - Operasi aritmatika.
 - Penggunaan konstanta (`final`).
-- Percabangan.
 - Output menggunakan `System.out`.
 
 ## 👨‍💻 Author
