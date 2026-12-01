@@ -31,7 +31,7 @@ Project ini merupakan program kasir sederhana yang dapat digunakan untuk menghit
 4. Jalankan file `KasirSederhana.java`.
 
 ## 🎯 Tujuan Project
-Project ini dibuat untuk mempelajari dan mempraktikkan dasar-dasar pemrograman Java, seperti:
+Project ini dibuat untuk mempelajari dan memahami dasar-dasar pemrograman Java, seperti:
 - Variabel dan tipe data.
 - Input menggunakan `Scanner`.
 - Operasi aritmatika.
